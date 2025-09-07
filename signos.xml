@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<signos>
+    <signo>
+        <dataInicio>21/03</dataInicio>
+        <dataFim>20/04</dataFim>
+        <signoNome>Áries</signoNome>
+        <imagem>assets/imgs/aries.png</imagem>
+        <descricao>Arianos são conhecidos por sua energia, entusiasmo e liderança. São pioneiros e corajosos, sempre prontos para iniciar novos projetos e enfrentar desafios.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>21/04</dataInicio>
+        <dataFim>20/05</dataFim>
+        <signoNome>Touro</signoNome>
+        <imagem>assets/imgs/touro.png</imagem>
+        <descricao>Taurinos são práticos, determinados e sensuais. Valorizam a segurança e o conforto, e são conhecidos por sua lealdade e persistência.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>21/05</dataInicio>
+        <dataFim>20/06</dataFim>
+        <signoNome>Gêmeos</signoNome>
+        <imagem>assets/imgs/gemeos.png</imagem>
+        <descricao>Geminianos são comunicativos, curiosos e versáteis. Adoram aprender coisas novas e socializar, mas podem ser inconstantes devido à sua dualidade.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>21/06</dataInicio>
+        <dataFim>22/07</dataFim>
+        <signoNome>Câncer</signoNome>
+        <imagem>assets/imgs/cancer.png</imagem>
+        <descricao>Cancerianos são emotivos, protetores e ligados à família. Possuem grande sensibilidade e intuição, mas podem ser um pouco temperamentais.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>23/07</dataInicio>
+        <dataFim>22/08</dataFim>
+        <signoNome>Leão</signoNome>
+        <imagem>assets/imgs/leao.png</imagem>
+        <descricao>Leoninos são criativos, generosos e autoconfiantes. Gostam de ser o centro das atenções e possuem um forte senso de nobreza e drama.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>23/08</dataInicio>
+        <dataFim>22/09</dataFim>
+        <signoNome>Virgem</signoNome>
+        <imagem>assets/imgs/virgem.png</imagem>
+        <descricao>Virginianos são práticos, analíticos e trabalhadores. São perfeccionistas e detalhistas, sempre buscando a ordem e a eficiência em tudo que fazem.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>23/09</dataInicio>
+        <dataFim>22/10</dataFim>
+        <signoNome>Libra</signoNome>
+        <imagem>assets/imgs/libra.png</imagem>
+        <descricao>Librianos são diplomáticos, charmosos e idealistas. Buscam o equilíbrio e a justiça em todas as suas relações e apreciam a beleza e a harmonia.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>23/10</dataInicio>
+        <dataFim>21/11</dataFim>
+        <signoNome>Escorpião</signoNome>
+        <imagem>assets/imgs/escorpiao.png</imagem>
+        <descricao>Escorpianos são intensos, passionais e determinados. São magnéticos e misteriosos, com uma grande capacidade de transformação e poder emocional.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>22/11</dataInicio>
+        <dataFim>21/12</dataFim>
+        <signoNome>Sagitário</signoNome>
+        <imagem>assets/imgs/sagitario.png</imagem>
+        <descricao>Sagitarianos são otimistas, aventureiros e intelectuais. Amam a liberdade e as viagens, e estão sempre em busca de conhecimento e novas experiências.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>22/12</dataInicio>
+        <dataFim>20/01</dataFim>
+        <signoNome>Capricórnio</signoNome>
+        <imagem>assets/imgs/capricornio.png</imagem>
+        <descricao>Capricornianos são responsáveis, disciplinados e ambiciosos. São práticos e focados em seus objetivos, construindo suas conquistas com paciência e trabalho duro.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>21/01</dataInicio>
+        <dataFim>18/02</dataFim>
+        <signoNome>Aquário</signoNome>
+        <imagem>assets/imgs/aquario.png</imagem>
+        <descricao>Aquarianos são originais, progressistas e humanitários. São independentes e intelectuais, sempre pensando no futuro e em formas de melhorar a sociedade.</descricao>
+    </signo>
+    <signo>
+        <dataInicio>19/02</dataInicio>
+        <dataFim>20/03</dataFim>
+        <signoNome>Peixes</signoNome>
+        <imagem>assets/imgs/peixes.png</imagem>
+        <descricao>Piscianos são sonhadores, empáticos e intuitivos. Possuem uma grande sensibilidade artística e espiritual, e se conectam profundamente com as emoções dos outros.</descricao>
+    </signo>
+</signos>
